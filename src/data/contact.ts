@@ -1,6 +1,6 @@
 export const contact = {
   email: "mohammedfaez064@gmail.com",
-  linkedin: "www.linkedin.com/in/faez-mohammed",
+  linkedin: "https://www.linkedin.com/in/faez-mohammed",
   github: "https://github.com",
   location: "Available for remote & on-site",
   availability: "Open to opportunities",
